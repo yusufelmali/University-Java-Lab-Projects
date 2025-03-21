@@ -6,7 +6,6 @@ public class GCDRec {
         int result = gcd(number1,number2);
         System.out.println("GCD of " + number1 + " and " + number2 + " = " + result);
     }
-
     private static int gcd(int number1, int number2){
         int remainder = number1 % number2;
         if(remainder == 0){

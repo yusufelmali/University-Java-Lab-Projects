@@ -12,7 +12,6 @@ public class GCDLoop {
                 result = divisor;
             }
         }
-
         System.out.println("GCD of " + n1 + " and " + n2 + " = " + result);
     }
 }
