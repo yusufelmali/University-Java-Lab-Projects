@@ -14,6 +14,7 @@ public class Main {
         Circle myFirstCircle = new Circle(10, new Point(4,4));
         Circle mySecondCircle = new Circle(4, new Point(5,5));
         System.out.println("Area of first Circle = " + myFirstCircle.area());
+        System.out.println("Perimeter of first Circle = " + myFirstCircle.perimeter());
         System.out.println(Circle.intersect(myFirstCircle,mySecondCircle));
 
     }
