@@ -1,33 +1,49 @@
 package drawing.version2;
 
+import java.awt.*;
 import java.util.ArrayList;
 
 import shapes.Circle;
 import shapes.Rectangle;
+import shapes.Square;
 
 public class Drawing {
 	
-	private ArrayList<Circle> circles = new ArrayList<Circle>();
-	private ArrayList<Rectangle> rectangles = new ArrayList<Rectangle>();
+
+	private ArrayList<Object> allShapes = new ArrayList<Object>();
 	
 	public double calculateTotalArea(){
 		double totalArea = 0;
 
-		for (Circle circle : circles){
-			totalArea += circle.area();    
+		for (Object shape : allShapes){
+			if(shape instanceof Rectangle){
+				Rectangle r = (Rectangle) shape;
+				totalArea += r.area();
+
+			}
 		}
-		
-		for (Rectangle rect : rectangles){            
-			totalArea += rect.area();     
-		}		
+
+		for (Object shape : allShapes){
+			if(shape instanceof Circle){
+				totalArea += ((Circle) shape).area();
+
+			}
+		}
+
+		for (Object shape : allShapes){
+			if(shape instanceof Square){
+				Square s = (Square) shape;
+				totalArea += s.area();
+
+			}
+		}
+
 		return totalArea;
 	}
-	
-	public void addCircle(Circle c) {
-		circles.add(c);
+
+	public void addShape(Object shape){
+		allShapes.add(shape);
 	}
-	
-	public void addRectangle(Rectangle r) {
-		rectangles.add(r);
-	}
+
+
 }
