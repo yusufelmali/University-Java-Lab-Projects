@@ -14,15 +14,41 @@ public class Main {
         while (!board.isEnded()) {
 
             int player = board.getCurrentPlayer();
+            int row = 0;
+            int col = 0;
+            boolean invalidCol = false;
+            boolean invalidRow = false;
 
-            System.out.print("Player " + player + " enter row number:");
-            int row = Integer.valueOf(reader.nextLine());
+            do{
+                System.out.print("Player " + player + " enter row number:");
+                try {
+                    row = Integer.valueOf(reader.nextLine());
+                    invalidRow = false;
+                }catch (NumberFormatException nfe){
+                    System.out.println("Invalid Integer");
+                    invalidRow = true;
+                }
+            }while(invalidRow);
+
+            do{
+                System.out.print("Player " + player + " enter column number:");
+                try {
+                    col = Integer.valueOf(reader.nextLine());
+                    invalidCol = false;
+                }catch (NumberFormatException nfe){
+                    System.out.println("Invalid Integer");
+                    invalidCol = true;
+                }
+            }while(invalidCol);
 
 
-            System.out.print("Player " + player + " enter column number:");
-            int col = Integer.valueOf(reader.nextLine());
+            try{
+                board.move(row, col);
 
-            board.move(row, col);
+            }catch (InvalidMoveException ime){
+                System.out.println(ime.getMessage());
+            }
+
             System.out.println(board);
         }
 
