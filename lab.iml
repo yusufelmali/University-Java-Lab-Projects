@@ -11,9 +11,11 @@
       <sourceFolder url="file://$MODULE_DIR$/lab6" isTestSource="false" />
       <sourceFolder url="file://$MODULE_DIR$/lab9" isTestSource="false" />
       <sourceFolder url="file://$MODULE_DIR$/lab11" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/lab12" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/lab13" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/lab14" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/lab7" isTestSource="false" />
       <excludeFolder url="file://$MODULE_DIR$/lab10" />
-      <excludeFolder url="file://$MODULE_DIR$/lab13" />
-      <excludeFolder url="file://$MODULE_DIR$/lab7" />
       <excludeFolder url="file://$MODULE_DIR$/lab8" />
     </content>
     <orderEntry type="inheritedJdk" />
